@@ -1,0 +1,2 @@
+BOOTSTRAP_SECRET=replace-with-a-long-random-one-time-secret
+ENVIRONMENT=development

@@ -1,0 +1,14 @@
+{
+  "name": "godia-prime-connect-enterprise",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create godia-prime-connect-db",
+    "db:migrate:local": "wrangler d1 migrations apply godia-prime-connect-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply godia-prime-connect-db --remote"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

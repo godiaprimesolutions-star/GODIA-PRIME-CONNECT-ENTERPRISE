@@ -1,0 +1,14 @@
+{
+  "Marketplace / Shop / Cart": "marketplace.png",
+  "POS / Cashier / Till": "pos.png",
+  "Suppliers / Distributors": "suppliers.png",
+  "Customers": "customers.png",
+  "Suppliers / distributors / agents / team": "business-partners.png",
+  "Reports / Owner dashboard": "reports.png",
+  "Orders / Deliveries / Tracking": "orders-delivery.png",
+  "M-PESA / Payments": "mpesa-payments.png",
+  "Shop stock / Inventory": "my-shop.png",
+  "Barcode scanning": "barcode-scanner.png",
+  "Profile / Help / Settings": "settings.png",
+  "Offline app shell": "offline-ready.png"
+}
